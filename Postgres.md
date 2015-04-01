@@ -1,7 +1,7 @@
 Para entrar en la consola de postgresql:
 
-`sudo -i -u postgres`
-`psql`
+ `sudo -i -u postgres`
+ `psql`
 
 Crear un nuevo role de postgresql (usuario), dentro de la consola:
 
@@ -9,6 +9,6 @@ Crear un nuevo role de postgresql (usuario), dentro de la consola:
 
 Para instalar la gema: 
 
-`sudo apt-get install libpq-dev`
-`gem install pg`
+ `sudo apt-get install libpq-dev`
+ `gem install pg`
 
