@@ -4,6 +4,10 @@ Para entrar en la consola de postgresql:
 
  `psql`
 
+Se puede cambiar la contraseña de la cuenta postgres dentro de la consola:
+
+`ALTER USER Postgres WITH PASSWORD '<newpassword>';`
+
 Crear un nuevo role de postgresql (usuario), dentro de la consola:
 
 `create role cybele with createdb login password 'cybele';`
