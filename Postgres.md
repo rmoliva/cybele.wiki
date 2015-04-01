@@ -14,3 +14,16 @@ Para instalar la gema:
 
  `gem install pg`
 
+Editar el fichero: 
+
+`sudo mcedit /etc/postgresql/9.3/main/postgresql.conf`
+
+Y descomentar:
+
+`listen_addresses = 'localhost'`
+
+Editar el fichero: 
+
+`sudo mcedit /etc/postgresql/9.3/main/pg_hba.conf`
+
+
